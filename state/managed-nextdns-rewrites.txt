@@ -1,4 +1,4 @@
-3dwarehouse.sketchup.com
+3.basecampapi.com
 4pda.to
 aave.com
 account.jetbrains.com
@@ -6,7 +6,9 @@ account.mongodb.com
 account.spotify.com
 account.wbgames.com
 accountmanagement.services.xerox.com
+accounts.autodesk.com
 accounts.supercell.com
+accounts.x.ai
 adobe.io
 aet.spotify.com
 afcs.dellcdn.com
@@ -20,7 +22,6 @@ alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
 amd.com
 analog.com
-analytics.spotify.com
 anthropic.com
 anthropic.qualtrics.com
 api-sg-central.trae.ai
@@ -29,8 +30,6 @@ api.fitbit.com
 api.imgur.com
 api.instagram.com
 api.jetbrains.ai
-api.manus.im
-api.spotify.com
 api.squareup.com
 api.trae.ai
 api.us.elevenlabs.io
@@ -38,8 +37,8 @@ api16-normal-alisg.mchost.guru
 apis.google.com
 app.n8n.cloud
 app.notion.com
-app.reve.com
 app.zerossl.com
+apresolve.spotify.com
 arduino.cc
 assistant-s3-pa.googleapis.com
 atlassian.com
@@ -102,20 +101,18 @@ claudemcpclient.com
 claudeusercontent.com
 clearance.deepl.com
 clickup.com
-cloud.mongodb.com
+cloud.oracle.com
 cms-images.mmst.eu
 codeium.com
 coingate.com
 connect.spotify.com
-console.anthropic.com
 console.groq.com
 console.neon.tech
-console.x.ai
 content-management-files.canva.com
+controlplane.tailscale.com
 copilot.microsoft.com
 coreweave.com
 corsair.com
-crashdump.spotify.com
 crunchyroll.com
 csp.withgoogle.com
 cursor-cdn.com
@@ -132,12 +129,14 @@ dellcdn.com
 designer.microsoft.com
 designify.com
 developer.nvidia.com
+developers.openai.com
 dict.deepl.com
 digikey.com
 digikeyassets.com
 discuss.ai.google.dev
 dl.appstreaming.autodesk.com
 dola.com
+download.jetbrains.com
 download.teamviewer.com
 downloads.intercomcdn.com
 downloads.malwarebytes.com
@@ -191,6 +190,8 @@ generativeai.google
 generativelanguage.googleapis.com
 genspark.ai
 geolocation.onetrust.com
+gew1-dealer.g2.spotify.com
+gew1-dealer.spotify.com
 gew1-spclient.spotify.com
 gist.githubusercontent.com
 github.com
@@ -200,10 +201,10 @@ graph.instagram.com
 grok.com
 grok.x.com
 guc3-spclient.spotify.com
-gue1-dealer.g2.spotify.com
 guidedhacking.com
 guilded.gg
 heads-ak-spotify-com.akamaized.net
+help.elevenlabs.io
 hume.ai
 hybrid-analysis.com
 i.instagram.com
@@ -248,7 +249,7 @@ malwarebytes.com
 manus.im
 manybooks.net
 marketplace.atlassian.com
-marketplace.elgato.com
+marketplace.windsurf.com
 mediaexpert.pl
 mediamarkt.pl
 meta.ai
@@ -336,7 +337,6 @@ spotifycdn.net
 squadbustersgame.com
 squareup.com
 ssl.gstatic.com
-static-assets-1.truthsocial.com
 static.canva.com
 static.cdninstagram.com
 static.naukimg.com
@@ -355,6 +355,7 @@ t.me
 tableau.com
 tailscale.com
 tapeop.dev
+tcr9i.chat.openai.com
 telegram.dog
 telegram.me
 telegram.org
@@ -385,7 +386,6 @@ unscreen.com
 updates.discord.com
 users.wix.com
 usher.ttvnw.net
-videos.openai.com
 waa-pa.clients6.google.com
 wap.spotifycdn.com
 wbagora.com
@@ -395,7 +395,6 @@ web.archive.org
 webchannel-alkalimakersuite-pa.clients6.google.com
 whimsical.com
 windguru.cz
-windsurf-stable.codeium.com
 windsurf.com
 wise.com
 ws.audioscrobbler.com
