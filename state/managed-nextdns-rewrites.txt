@@ -1,9 +1,12 @@
 3.basecampapi.com
+3dwarehouse.sketchup.com
 4pda.to
 aave.com
+account.mongodb.com
 account.spotify.com
 accountmanagement.services.xerox.com
 accounts.autodesk.com
+accounts.spotify.com
 accounts.supercell.com
 adobe.com
 adobe.io
@@ -32,6 +35,8 @@ api.trae.ai
 api.us.elevenlabs.io
 api16-normal-alisg.mchost.guru
 apis.google.com
+app.n8n.cloud
+app.notion.com
 app.reve.com
 app.zerossl.com
 apresolve.spotify.com
@@ -43,7 +48,6 @@ audio-cf.spotifycdn.com
 audio4-ak-spotify-com.akamaized.net
 audio4-fa-tls13.spotifycdn.com
 audioscrobbler.com
-auth.deepl.com
 auth.grazie.ai
 auth.spotify.com
 autodesk.com
@@ -73,6 +77,7 @@ buf.build
 builds.parsec.app
 bumble.com
 buymeacoffee.com
+calendar.notion.so
 camo.githubassets.com
 camo.githubusercontent.com
 canva-apps.com
@@ -101,10 +106,12 @@ clearance.deepl.com
 clickup.com
 client-api.linear.app
 cloud.mongodb.com
+cloud.oracle.com
 cms-images.mmst.eu
 codeium.com
 coingate.com
 connect.spotify.com
+console.anthropic.com
 console.groq.com
 console.neon.tech
 console.x.ai
@@ -112,6 +119,7 @@ controlplane.tailscale.com
 copilot.microsoft.com
 coreweave.com
 corsair.com
+crashdump.spotify.com
 crunchyroll.com
 csp.withgoogle.com
 cursor-cdn.com
@@ -127,7 +135,6 @@ dellcdn.com
 designer.microsoft.com
 designify.com
 developer.nvidia.com
-developers.openai.com
 dict.deepl.com
 digikey.com
 digikeyassets.com
@@ -156,6 +163,7 @@ etsy.com
 eu.posthog.com
 euro.com.pl
 evike.com
+extensions.sketchup.com
 f00.esfr.pl
 facebook.com
 fast.com
@@ -187,6 +195,7 @@ generativeai.google
 generativelanguage.googleapis.com
 genspark.ai
 geolocation.onetrust.com
+gew1-dealer.spotify.com
 gew1-spclient.spotify.com
 gist.githubusercontent.com
 github.com
@@ -195,6 +204,7 @@ gql.twitch.tv
 graph.instagram.com
 grok.com
 grok.x.com
+guc3-dealer.g2.spotify.com
 guc3-spclient.spotify.com
 guidedhacking.com
 guilded.gg
@@ -244,7 +254,9 @@ makitalatinamerica.com
 malwarebytes.com
 manus.im
 manybooks.net
+marketplace.atlassian.com
 marketplace.elgato.com
+marketplace.windsurf.com
 mediaexpert.pl
 mediamarkt.pl
 meta.ai
@@ -272,7 +284,6 @@ notebooklm.google.com
 notion.com
 notion.so
 ntc.party
-nvidia.com
 o.pki.goog
 oaistatic.com
 oaiusercontent.com
@@ -284,16 +295,17 @@ open-exp.spotifycdn.com
 open.spotify.com
 openai.com
 openrouter.ai
-operator.chatgpt.com
 oracle.com
 padi.com
 pandasecurity.com
 parsec.app
 patreon.com
+payment.deezer.com
 pcmag.com
 people-pa.clients6.google.com
 pi.ai
 platform.claude.com
+plugins.jetbrains.com
 powertoolsuk.co.uk
 private-user-images.githubusercontent.com
 proactivebackend-pa.googleapis.com
@@ -344,6 +356,7 @@ strava.com
 supercell.com
 superpharm.eu
 superpharm.pl
+support.xerox.com
 surveymonkey.com
 swap-api.pump.fun
 sydney.bing.com
@@ -351,6 +364,7 @@ t.me
 tableau.com
 tailscale.com
 tapeop.dev
+tcr9i.chat.openai.com
 telegram.dog
 telegram.me
 telegram.org
@@ -405,6 +419,5 @@ xiaomi.eu
 xsts.auth.xboxlive.com
 yeggi.com
 youtrack.cloud
-youtrack.jetbrains.com
 zapier-deployment.com
 zapier.com
